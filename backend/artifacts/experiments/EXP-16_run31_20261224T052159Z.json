@@ -1,0 +1,59 @@
+{
+  "id": 31,
+  "experiment_code": "EXP-16",
+  "name": "BOPTEST Closed-Loop Control Validation",
+  "simulator": "boptest",
+  "testcase": "bestest_air",
+  "url": "http://127.0.0.1:5000",
+  "steps": 48,
+  "seed": 42,
+  "chart_metric": "total_energy_kwh",
+  "x_key": "controller",
+  "status": "completed",
+  "rows": [
+    {
+      "controller": "rule_based",
+      "data_source_label": "BOPTEST Physics Engine (External REST)",
+      "steps": 48,
+      "total_energy_kwh": 9.147,
+      "peak_demand_kw": 2.384,
+      "electricity_cost_usd": 1.646,
+      "total_carbon_kg": 3.8417,
+      "comfort_violation_hours": 7.25,
+      "degree_hours_outside_band": 17.553,
+      "avg_decision_ms": 0.466,
+      "setpoint_slew_std": 0.5772,
+      "energy_savings_pct": 0.0
+    },
+    {
+      "controller": "mpc",
+      "data_source_label": "BOPTEST Physics Engine (External REST)",
+      "steps": 48,
+      "total_energy_kwh": 10.016,
+      "peak_demand_kw": 1.732,
+      "electricity_cost_usd": 1.803,
+      "total_carbon_kg": 4.2067,
+      "comfort_violation_hours": 7.0,
+      "degree_hours_outside_band": 7.015,
+      "avg_decision_ms": 0.699,
+      "setpoint_slew_std": 0.2392,
+      "energy_savings_pct": -9.5
+    },
+    {
+      "controller": "rl_ppo",
+      "data_source_label": "BOPTEST Physics Engine (External REST)",
+      "steps": 48,
+      "total_energy_kwh": 17.856,
+      "peak_demand_kw": 2.18,
+      "electricity_cost_usd": 3.214,
+      "total_carbon_kg": 7.4995,
+      "comfort_violation_hours": 0.25,
+      "degree_hours_outside_band": 0.085,
+      "avg_decision_ms": 1.588,
+      "setpoint_slew_std": 0.2629,
+      "energy_savings_pct": -95.21
+    }
+  ],
+  "summary": "On BOPTEST testcase bestest_air over 48 15-minute steps, rule_based used the least energy (9.147 kWh).",
+  "limitation": "BOPTEST actuation currently maps the mean requested setpoint to one override input; zone-level actuators are not independently controlled."
+}

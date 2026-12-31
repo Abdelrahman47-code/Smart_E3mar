@@ -1,0 +1,4 @@
+dataset,horizon_hours,mae,mape_ge_1kwh,mape_samples,model,protocol,r2,rmse,test_samples,train_samples
+BDG2,24,21.7129,20.35,95821,seasonal_naive,temporal_holdout,0.8659,66.471,111835,0
+BDG2,24,22.2796,33.43,95821,ridge,temporal_holdout,0.9171,52.249,111835,521759
+BDG2,24,13.3353,13.44,95821,xgboost,temporal_holdout,0.9519,39.8128,111835,521759

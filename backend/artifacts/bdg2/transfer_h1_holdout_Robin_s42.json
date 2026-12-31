@@ -1,0 +1,47 @@
+{
+  "experiment_code": "EXP-10",
+  "name": "BDG2 Scratch vs Zero/Few-Shot Transfer to Unseen Buildings",
+  "dataset_source": "Building Data Genome Project 2 (BDG2). Zenodo 3887306. DOI: 10.5281/zenodo.3887306. License: CC BY 4.0.",
+  "doi": "10.5281/zenodo.3887306",
+  "horizon_hours": 1,
+  "holdout_sites": [
+    "Robin"
+  ],
+  "few_shot_days": 3,
+  "seed": 42,
+  "rows": [
+    {
+      "model": "seasonal_naive",
+      "protocol": "zero_shot",
+      "dataset": "BDG2",
+      "horizon_hours": 1,
+      "holdout_sites": "Robin",
+      "source_buildings": 10,
+      "holdout_buildings": 1,
+      "adaptation_hours": 0,
+      "test_samples": 2602,
+      "mae": 10.861,
+      "rmse": 17.8067,
+      "mape_ge_1kwh": 18.08,
+      "mape_samples": 2602,
+      "r2": 0.446
+    }
+  ],
+  "per_building": [
+    {
+      "model": "seasonal_naive",
+      "protocol": "zero_shot",
+      "building_id": "Robin_office_Gayle",
+      "site_id": "Robin",
+      "test_samples": 2602,
+      "mae": 10.861,
+      "rmse": 17.8067,
+      "mape_ge_1kwh": 18.08,
+      "mape_samples": 2602,
+      "r2": 0.446
+    }
+  ],
+  "chart_metric": "rmse",
+  "x_key": "model",
+  "summary": "Transfer from 10 source buildings to 1 held-out buildings across sites Robin (h=1h): zero-shot best RMSE=17.8067 (seasonal_naive, R\u00b2=0.446)."
+}

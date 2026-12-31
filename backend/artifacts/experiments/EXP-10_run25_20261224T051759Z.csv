@@ -1,0 +1,8 @@
+adaptation_hours,dataset,holdout_buildings,holdout_sites,horizon_hours,mae,mape_ge_1kwh,mape_samples,model,protocol,r2,rmse,source_buildings,test_samples
+0,BDG2,8,"Robin,Shrew",24,5.5997,19.06,10396,seasonal_naive,zero_shot,0.8801,12.0776,35,20792
+1344,BDG2,8,"Robin,Shrew",24,14.7939,28.6,10396,ridge,scratch,0.7269,18.2248,0,20792
+0,BDG2,8,"Robin,Shrew",24,11.4983,20.52,10396,ridge,zero_shot,0.8258,14.5552,35,20792
+1344,BDG2,8,"Robin,Shrew",24,11.3752,20.29,10396,ridge,few_shot,0.831,14.336,35,20792
+1344,BDG2,8,"Robin,Shrew",24,37.0271,22.05,10396,xgboost,scratch,-0.6746,45.1279,0,20792
+0,BDG2,8,"Robin,Shrew",24,5.3665,11.42,10396,xgboost,zero_shot,0.945,8.1795,35,20792
+1344,BDG2,8,"Robin,Shrew",24,5.2532,11.33,10396,xgboost,few_shot,0.9436,8.2809,35,20792

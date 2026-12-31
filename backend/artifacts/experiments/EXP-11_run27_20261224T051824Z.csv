@@ -1,0 +1,4 @@
+dataset,horizon_hours,mae,model,protocol,r2,rmse,target,test_samples,train_samples
+SmartLivingEPC,24,1.2444,seasonal_naive,temporal_holdout,0.5291,1.5723,indoor_temp_c,3911,0
+SmartLivingEPC,24,1.0021,ridge,temporal_holdout,0.6858,1.2843,indoor_temp_c,3911,18236
+SmartLivingEPC,24,1.0716,xgboost,temporal_holdout,0.6442,1.3667,indoor_temp_c,3911,18236

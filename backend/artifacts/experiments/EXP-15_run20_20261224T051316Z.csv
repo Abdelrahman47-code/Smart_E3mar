@@ -1,0 +1,3 @@
+avg_decision_ms,building_code,carbon_factor_kg_per_kwh,comfort_violation_hours,comfort_violations_count,confidence_gate,controller,degree_hours_outside_band,electricity_cost_usd,label,peak_demand_kw,scenario,setpoint_slew_std,steps,total_carbon_kg,total_energy_kwh,unsafe_actions
+45.452,nexus_hq,0.42,51.0,204,False,mpc,23.19,170.54,MPC (no confidence gate),64.14,normal_weather,0.3359,96,358.0601,852.52,0
+30.11,nexus_hq,0.42,55.0,220,True,mpc,22.45,169.7,MPC (confidence gate),63.96,normal_weather,0.2113,96,356.3087,848.35,0

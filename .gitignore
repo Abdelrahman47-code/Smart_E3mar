@@ -1,0 +1,44 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend builds
+node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+*.tsbuildinfo
+
+# Local secrets & runtime databases
+.env
+backend/.env
+*.db
+*.sqlite
+*.sqlite3
+backend/smart_e3mar.db
+
+# Large local datasets (keep folder README for setup instructions)
+backend/data/*
+!backend/data/README.md
+
+# External upstream BOPTEST Docker repo (kept separate on disk)
+project1_boptest/
+
+# Optional large model/report binaries (keep JSON/CSV benchmark results in Git)
+backend/artifacts/models/*.pkl
+backend/artifacts/models/*.pt
+backend/artifacts/bdg2/*.pt
+backend/artifacts/reports/*.html
+backend/artifacts/reports/*.md
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

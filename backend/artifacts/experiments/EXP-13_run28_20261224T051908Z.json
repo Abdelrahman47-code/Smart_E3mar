@@ -1,0 +1,1224 @@
+{
+  "id": 28,
+  "experiment_code": "EXP-13",
+  "name": "BDG2 Quantile Forecast Coverage",
+  "dataset_source": "Building Data Genome Project 2 (BDG2). Zenodo 3887306. DOI: 10.5281/zenodo.3887306. License: CC BY 4.0.",
+  "doi": "10.5281/zenodo.3887306",
+  "horizon_hours": 1,
+  "alpha": 0.05,
+  "seed": 42,
+  "rows": [
+    {
+      "model": "seasonal_naive",
+      "dataset": "BDG2",
+      "horizon_hours": 1,
+      "target_coverage": 0.95,
+      "empirical_coverage": 0.9439,
+      "mean_interval_width_kwh": 138.2415,
+      "interval_score": 449.452,
+      "calibration_samples": 111964,
+      "test_samples": 111975,
+      "residual_quantile_low": -67.9791,
+      "residual_quantile_high": 70.2624
+    },
+    {
+      "model": "ridge",
+      "dataset": "BDG2",
+      "horizon_hours": 1,
+      "target_coverage": 0.95,
+      "empirical_coverage": 0.9516,
+      "mean_interval_width_kwh": 51.4613,
+      "interval_score": 128.1291,
+      "calibration_samples": 111964,
+      "test_samples": 111975,
+      "residual_quantile_low": -25.3534,
+      "residual_quantile_high": 26.1079
+    },
+    {
+      "model": "xgboost",
+      "dataset": "BDG2",
+      "horizon_hours": 1,
+      "target_coverage": 0.95,
+      "empirical_coverage": 0.9516,
+      "mean_interval_width_kwh": 48.6272,
+      "interval_score": 118.0026,
+      "calibration_samples": 111964,
+      "test_samples": 111975,
+      "residual_quantile_low": -24.2811,
+      "residual_quantile_high": 24.3461
+    }
+  ],
+  "previews": [
+    {
+      "model": "seasonal_naive",
+      "points": [
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-29T23:00:00",
+          "actual": 16.41,
+          "predicted": 15.102,
+          "lower_ci": -52.877,
+          "upper_ci": 85.365
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T00:00:00",
+          "actual": 16.055,
+          "predicted": 15.99,
+          "lower_ci": -51.989,
+          "upper_ci": 86.252
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T01:00:00",
+          "actual": 16.33,
+          "predicted": 15.4,
+          "lower_ci": -52.579,
+          "upper_ci": 85.662
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T02:00:00",
+          "actual": 15.893,
+          "predicted": 15.283,
+          "lower_ci": -52.697,
+          "upper_ci": 85.545
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T03:00:00",
+          "actual": 14.78,
+          "predicted": 14.505,
+          "lower_ci": -53.474,
+          "upper_ci": 84.767
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T04:00:00",
+          "actual": 14.668,
+          "predicted": 14.203,
+          "lower_ci": -53.777,
+          "upper_ci": 84.465
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T05:00:00",
+          "actual": 14.82,
+          "predicted": 14.223,
+          "lower_ci": -53.757,
+          "upper_ci": 84.485
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T06:00:00",
+          "actual": 14.428,
+          "predicted": 14.193,
+          "lower_ci": -53.787,
+          "upper_ci": 84.455
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T07:00:00",
+          "actual": 11.812,
+          "predicted": 15.54,
+          "lower_ci": -52.439,
+          "upper_ci": 85.802
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T08:00:00",
+          "actual": 7.593,
+          "predicted": 12.838,
+          "lower_ci": -55.142,
+          "upper_ci": 83.1
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T09:00:00",
+          "actual": 7.565,
+          "predicted": 8.408,
+          "lower_ci": -59.572,
+          "upper_ci": 78.67
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T10:00:00",
+          "actual": 7.532,
+          "predicted": 7.978,
+          "lower_ci": -60.002,
+          "upper_ci": 78.24
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T11:00:00",
+          "actual": 7.428,
+          "predicted": 7.715,
+          "lower_ci": -60.264,
+          "upper_ci": 77.977
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T12:00:00",
+          "actual": 7.647,
+          "predicted": 7.978,
+          "lower_ci": -60.002,
+          "upper_ci": 78.24
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T13:00:00",
+          "actual": 7.598,
+          "predicted": 8.125,
+          "lower_ci": -59.854,
+          "upper_ci": 78.387
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T14:00:00",
+          "actual": 7.75,
+          "predicted": 8.287,
+          "lower_ci": -59.692,
+          "upper_ci": 78.55
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T15:00:00",
+          "actual": 11.9,
+          "predicted": 8.287,
+          "lower_ci": -59.692,
+          "upper_ci": 78.55
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T16:00:00",
+          "actual": 14.102,
+          "predicted": 11.48,
+          "lower_ci": -56.499,
+          "upper_ci": 81.742
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T17:00:00",
+          "actual": 14.45,
+          "predicted": 13.928,
+          "lower_ci": -54.052,
+          "upper_ci": 84.19
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T18:00:00",
+          "actual": 14.7,
+          "predicted": 14.255,
+          "lower_ci": -53.724,
+          "upper_ci": 84.517
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T19:00:00",
+          "actual": 14.562,
+          "predicted": 14.113,
+          "lower_ci": -53.867,
+          "upper_ci": 84.375
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T20:00:00",
+          "actual": 14.393,
+          "predicted": 15.205,
+          "lower_ci": -52.774,
+          "upper_ci": 85.467
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T21:00:00",
+          "actual": 14.248,
+          "predicted": 14.287,
+          "lower_ci": -53.692,
+          "upper_ci": 84.55
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T22:00:00",
+          "actual": 14.152,
+          "predicted": 15.453,
+          "lower_ci": -52.527,
+          "upper_ci": 85.715
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T23:00:00",
+          "actual": 13.662,
+          "predicted": 16.348,
+          "lower_ci": -51.632,
+          "upper_ci": 86.61
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T00:00:00",
+          "actual": 14.072,
+          "predicted": 16.41,
+          "lower_ci": -51.569,
+          "upper_ci": 86.672
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T01:00:00",
+          "actual": 13.84,
+          "predicted": 16.055,
+          "lower_ci": -51.924,
+          "upper_ci": 86.317
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T02:00:00",
+          "actual": 14.265,
+          "predicted": 16.33,
+          "lower_ci": -51.649,
+          "upper_ci": 86.592
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T03:00:00",
+          "actual": 13.975,
+          "predicted": 15.893,
+          "lower_ci": -52.087,
+          "upper_ci": 86.155
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T04:00:00",
+          "actual": 15.11,
+          "predicted": 14.78,
+          "lower_ci": -53.199,
+          "upper_ci": 85.042
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T05:00:00",
+          "actual": 14.925,
+          "predicted": 14.668,
+          "lower_ci": -53.312,
+          "upper_ci": 84.93
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T06:00:00",
+          "actual": 14.912,
+          "predicted": 14.82,
+          "lower_ci": -53.159,
+          "upper_ci": 85.082
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T07:00:00",
+          "actual": 11.668,
+          "predicted": 14.428,
+          "lower_ci": -53.552,
+          "upper_ci": 84.69
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T08:00:00",
+          "actual": 7.575,
+          "predicted": 11.812,
+          "lower_ci": -56.167,
+          "upper_ci": 82.075
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T09:00:00",
+          "actual": 7.027,
+          "predicted": 7.593,
+          "lower_ci": -60.387,
+          "upper_ci": 77.855
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T10:00:00",
+          "actual": 7.44,
+          "predicted": 7.565,
+          "lower_ci": -60.414,
+          "upper_ci": 77.827
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T11:00:00",
+          "actual": 7.202,
+          "predicted": 7.532,
+          "lower_ci": -60.447,
+          "upper_ci": 77.795
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T12:00:00",
+          "actual": 7.372,
+          "predicted": 7.428,
+          "lower_ci": -60.552,
+          "upper_ci": 77.69
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T13:00:00",
+          "actual": 7.63,
+          "predicted": 7.647,
+          "lower_ci": -60.332,
+          "upper_ci": 77.91
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T14:00:00",
+          "actual": 7.692,
+          "predicted": 7.598,
+          "lower_ci": -60.382,
+          "upper_ci": 77.86
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T15:00:00",
+          "actual": 10.265,
+          "predicted": 7.75,
+          "lower_ci": -60.229,
+          "upper_ci": 78.012
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T16:00:00",
+          "actual": 14.518,
+          "predicted": 11.9,
+          "lower_ci": -56.079,
+          "upper_ci": 82.162
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T17:00:00",
+          "actual": 14.96,
+          "predicted": 14.102,
+          "lower_ci": -53.877,
+          "upper_ci": 84.365
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T18:00:00",
+          "actual": 15.33,
+          "predicted": 14.45,
+          "lower_ci": -53.529,
+          "upper_ci": 84.712
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T19:00:00",
+          "actual": 15.16,
+          "predicted": 14.7,
+          "lower_ci": -53.279,
+          "upper_ci": 84.962
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T20:00:00",
+          "actual": 14.875,
+          "predicted": 14.562,
+          "lower_ci": -53.417,
+          "upper_ci": 84.825
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T21:00:00",
+          "actual": 14.477,
+          "predicted": 14.393,
+          "lower_ci": -53.587,
+          "upper_ci": 84.655
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T22:00:00",
+          "actual": 14.553,
+          "predicted": 14.248,
+          "lower_ci": -53.732,
+          "upper_ci": 84.51
+        }
+      ]
+    },
+    {
+      "model": "ridge",
+      "points": [
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-29T23:00:00",
+          "actual": 16.41,
+          "predicted": 12.193,
+          "lower_ci": -13.16,
+          "upper_ci": 38.301
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T00:00:00",
+          "actual": 16.055,
+          "predicted": 11.122,
+          "lower_ci": -14.231,
+          "upper_ci": 37.23
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T01:00:00",
+          "actual": 16.33,
+          "predicted": 12.127,
+          "lower_ci": -13.226,
+          "upper_ci": 38.235
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T02:00:00",
+          "actual": 15.893,
+          "predicted": 14.279,
+          "lower_ci": -11.075,
+          "upper_ci": 40.386
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T03:00:00",
+          "actual": 14.78,
+          "predicted": 15.254,
+          "lower_ci": -10.1,
+          "upper_ci": 41.362
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T04:00:00",
+          "actual": 14.668,
+          "predicted": 15.581,
+          "lower_ci": -9.772,
+          "upper_ci": 41.689
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T05:00:00",
+          "actual": 14.82,
+          "predicted": 17.028,
+          "lower_ci": -8.325,
+          "upper_ci": 43.136
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T06:00:00",
+          "actual": 14.428,
+          "predicted": 18.131,
+          "lower_ci": -7.223,
+          "upper_ci": 44.239
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T07:00:00",
+          "actual": 11.812,
+          "predicted": 18.207,
+          "lower_ci": -7.147,
+          "upper_ci": 44.315
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T08:00:00",
+          "actual": 7.593,
+          "predicted": 15.267,
+          "lower_ci": -10.086,
+          "upper_ci": 41.375
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T09:00:00",
+          "actual": 7.565,
+          "predicted": 10.626,
+          "lower_ci": -14.728,
+          "upper_ci": 36.734
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T10:00:00",
+          "actual": 7.532,
+          "predicted": 11.453,
+          "lower_ci": -13.9,
+          "upper_ci": 37.561
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T11:00:00",
+          "actual": 7.428,
+          "predicted": 10.398,
+          "lower_ci": -14.955,
+          "upper_ci": 36.506
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T12:00:00",
+          "actual": 7.647,
+          "predicted": 8.968,
+          "lower_ci": -16.386,
+          "upper_ci": 35.076
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T13:00:00",
+          "actual": 7.598,
+          "predicted": 7.835,
+          "lower_ci": -17.518,
+          "upper_ci": 33.943
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T14:00:00",
+          "actual": 7.75,
+          "predicted": 6.059,
+          "lower_ci": -19.295,
+          "upper_ci": 32.167
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T15:00:00",
+          "actual": 11.9,
+          "predicted": 4.693,
+          "lower_ci": -20.661,
+          "upper_ci": 30.801
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T16:00:00",
+          "actual": 14.102,
+          "predicted": 8.487,
+          "lower_ci": -16.867,
+          "upper_ci": 34.594
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T17:00:00",
+          "actual": 14.45,
+          "predicted": 8.493,
+          "lower_ci": -16.86,
+          "upper_ci": 34.601
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T18:00:00",
+          "actual": 14.7,
+          "predicted": 7.18,
+          "lower_ci": -18.174,
+          "upper_ci": 33.287
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T19:00:00",
+          "actual": 14.562,
+          "predicted": 6.742,
+          "lower_ci": -18.611,
+          "upper_ci": 32.85
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T20:00:00",
+          "actual": 14.393,
+          "predicted": 6.235,
+          "lower_ci": -19.118,
+          "upper_ci": 32.343
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T21:00:00",
+          "actual": 14.248,
+          "predicted": 6.288,
+          "lower_ci": -19.066,
+          "upper_ci": 32.396
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T22:00:00",
+          "actual": 14.152,
+          "predicted": 6.91,
+          "lower_ci": -18.443,
+          "upper_ci": 33.018
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T23:00:00",
+          "actual": 13.662,
+          "predicted": 7.823,
+          "lower_ci": -17.53,
+          "upper_ci": 33.931
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T00:00:00",
+          "actual": 14.072,
+          "predicted": 8.975,
+          "lower_ci": -16.379,
+          "upper_ci": 35.083
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T01:00:00",
+          "actual": 13.84,
+          "predicted": 10.962,
+          "lower_ci": -14.391,
+          "upper_ci": 37.07
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T02:00:00",
+          "actual": 14.265,
+          "predicted": 12.086,
+          "lower_ci": -13.268,
+          "upper_ci": 38.194
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T03:00:00",
+          "actual": 13.975,
+          "predicted": 14.122,
+          "lower_ci": -11.231,
+          "upper_ci": 40.23
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T04:00:00",
+          "actual": 15.11,
+          "predicted": 15.018,
+          "lower_ci": -10.336,
+          "upper_ci": 41.126
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T05:00:00",
+          "actual": 14.925,
+          "predicted": 17.974,
+          "lower_ci": -7.379,
+          "upper_ci": 44.082
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T06:00:00",
+          "actual": 14.912,
+          "predicted": 18.27,
+          "lower_ci": -7.083,
+          "upper_ci": 44.378
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T07:00:00",
+          "actual": 11.668,
+          "predicted": 18.962,
+          "lower_ci": -6.392,
+          "upper_ci": 45.07
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T08:00:00",
+          "actual": 7.575,
+          "predicted": 15.03,
+          "lower_ci": -10.324,
+          "upper_ci": 41.138
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T09:00:00",
+          "actual": 7.027,
+          "predicted": 10.873,
+          "lower_ci": -14.48,
+          "upper_ci": 36.981
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T10:00:00",
+          "actual": 7.44,
+          "predicted": 11.068,
+          "lower_ci": -14.286,
+          "upper_ci": 37.176
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T11:00:00",
+          "actual": 7.202,
+          "predicted": 10.852,
+          "lower_ci": -14.501,
+          "upper_ci": 36.96
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T12:00:00",
+          "actual": 7.372,
+          "predicted": 9.12,
+          "lower_ci": -16.233,
+          "upper_ci": 35.228
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T13:00:00",
+          "actual": 7.63,
+          "predicted": 8.01,
+          "lower_ci": -17.344,
+          "upper_ci": 34.117
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T14:00:00",
+          "actual": 7.692,
+          "predicted": 6.681,
+          "lower_ci": -18.672,
+          "upper_ci": 32.789
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T15:00:00",
+          "actual": 10.265,
+          "predicted": 5.027,
+          "lower_ci": -20.327,
+          "upper_ci": 31.135
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T16:00:00",
+          "actual": 14.518,
+          "predicted": 6.848,
+          "lower_ci": -18.506,
+          "upper_ci": 32.955
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T17:00:00",
+          "actual": 14.96,
+          "predicted": 10.012,
+          "lower_ci": -15.341,
+          "upper_ci": 36.12
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T18:00:00",
+          "actual": 15.33,
+          "predicted": 7.996,
+          "lower_ci": -17.358,
+          "upper_ci": 34.104
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T19:00:00",
+          "actual": 15.16,
+          "predicted": 7.722,
+          "lower_ci": -17.632,
+          "upper_ci": 33.83
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T20:00:00",
+          "actual": 14.875,
+          "predicted": 7.146,
+          "lower_ci": -18.207,
+          "upper_ci": 33.254
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T21:00:00",
+          "actual": 14.477,
+          "predicted": 6.982,
+          "lower_ci": -18.371,
+          "upper_ci": 33.09
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T22:00:00",
+          "actual": 14.553,
+          "predicted": 7.146,
+          "lower_ci": -18.207,
+          "upper_ci": 33.254
+        }
+      ]
+    },
+    {
+      "model": "xgboost",
+      "points": [
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-29T23:00:00",
+          "actual": 16.41,
+          "predicted": 15.554,
+          "lower_ci": -8.727,
+          "upper_ci": 39.9
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T00:00:00",
+          "actual": 16.055,
+          "predicted": 15.662,
+          "lower_ci": -8.619,
+          "upper_ci": 40.008
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T01:00:00",
+          "actual": 16.33,
+          "predicted": 15.482,
+          "lower_ci": -8.8,
+          "upper_ci": 39.828
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T02:00:00",
+          "actual": 15.893,
+          "predicted": 15.678,
+          "lower_ci": -8.603,
+          "upper_ci": 40.024
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T03:00:00",
+          "actual": 14.78,
+          "predicted": 15.503,
+          "lower_ci": -8.778,
+          "upper_ci": 39.849
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T04:00:00",
+          "actual": 14.668,
+          "predicted": 14.449,
+          "lower_ci": -9.832,
+          "upper_ci": 38.796
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T05:00:00",
+          "actual": 14.82,
+          "predicted": 14.667,
+          "lower_ci": -9.614,
+          "upper_ci": 39.013
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T06:00:00",
+          "actual": 14.428,
+          "predicted": 15.011,
+          "lower_ci": -9.27,
+          "upper_ci": 39.357
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T07:00:00",
+          "actual": 11.812,
+          "predicted": 14.523,
+          "lower_ci": -9.758,
+          "upper_ci": 38.869
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T08:00:00",
+          "actual": 7.593,
+          "predicted": 12.464,
+          "lower_ci": -11.817,
+          "upper_ci": 36.81
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T09:00:00",
+          "actual": 7.565,
+          "predicted": 8.897,
+          "lower_ci": -15.384,
+          "upper_ci": 33.243
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T10:00:00",
+          "actual": 7.532,
+          "predicted": 8.558,
+          "lower_ci": -15.723,
+          "upper_ci": 32.904
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T11:00:00",
+          "actual": 7.428,
+          "predicted": 8.519,
+          "lower_ci": -15.762,
+          "upper_ci": 32.865
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T12:00:00",
+          "actual": 7.647,
+          "predicted": 8.519,
+          "lower_ci": -15.762,
+          "upper_ci": 32.865
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T13:00:00",
+          "actual": 7.598,
+          "predicted": 8.603,
+          "lower_ci": -15.678,
+          "upper_ci": 32.949
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T14:00:00",
+          "actual": 7.75,
+          "predicted": 8.506,
+          "lower_ci": -15.775,
+          "upper_ci": 32.852
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T15:00:00",
+          "actual": 11.9,
+          "predicted": 9.182,
+          "lower_ci": -15.099,
+          "upper_ci": 33.528
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T16:00:00",
+          "actual": 14.102,
+          "predicted": 12.075,
+          "lower_ci": -12.207,
+          "upper_ci": 36.421
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T17:00:00",
+          "actual": 14.45,
+          "predicted": 14.039,
+          "lower_ci": -10.242,
+          "upper_ci": 38.385
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T18:00:00",
+          "actual": 14.7,
+          "predicted": 14.163,
+          "lower_ci": -10.118,
+          "upper_ci": 38.509
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T19:00:00",
+          "actual": 14.562,
+          "predicted": 14.51,
+          "lower_ci": -9.771,
+          "upper_ci": 38.856
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T20:00:00",
+          "actual": 14.393,
+          "predicted": 14.483,
+          "lower_ci": -9.798,
+          "upper_ci": 38.829
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T21:00:00",
+          "actual": 14.248,
+          "predicted": 14.023,
+          "lower_ci": -10.258,
+          "upper_ci": 38.369
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T22:00:00",
+          "actual": 14.152,
+          "predicted": 13.995,
+          "lower_ci": -10.286,
+          "upper_ci": 38.341
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-30T23:00:00",
+          "actual": 13.662,
+          "predicted": 13.991,
+          "lower_ci": -10.29,
+          "upper_ci": 38.337
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T00:00:00",
+          "actual": 14.072,
+          "predicted": 13.503,
+          "lower_ci": -10.778,
+          "upper_ci": 37.85
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T01:00:00",
+          "actual": 13.84,
+          "predicted": 13.98,
+          "lower_ci": -10.302,
+          "upper_ci": 38.326
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T02:00:00",
+          "actual": 14.265,
+          "predicted": 14.019,
+          "lower_ci": -10.262,
+          "upper_ci": 38.365
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T03:00:00",
+          "actual": 13.975,
+          "predicted": 14.184,
+          "lower_ci": -10.097,
+          "upper_ci": 38.53
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T04:00:00",
+          "actual": 15.11,
+          "predicted": 13.893,
+          "lower_ci": -10.388,
+          "upper_ci": 38.239
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T05:00:00",
+          "actual": 14.925,
+          "predicted": 14.811,
+          "lower_ci": -9.47,
+          "upper_ci": 39.157
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T06:00:00",
+          "actual": 14.912,
+          "predicted": 15.155,
+          "lower_ci": -9.126,
+          "upper_ci": 39.501
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T07:00:00",
+          "actual": 11.668,
+          "predicted": 14.931,
+          "lower_ci": -9.351,
+          "upper_ci": 39.277
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T08:00:00",
+          "actual": 7.575,
+          "predicted": 12.491,
+          "lower_ci": -11.79,
+          "upper_ci": 36.837
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T09:00:00",
+          "actual": 7.027,
+          "predicted": 8.924,
+          "lower_ci": -15.358,
+          "upper_ci": 33.27
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T10:00:00",
+          "actual": 7.44,
+          "predicted": 8.042,
+          "lower_ci": -16.239,
+          "upper_ci": 32.388
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T11:00:00",
+          "actual": 7.202,
+          "predicted": 8.545,
+          "lower_ci": -15.736,
+          "upper_ci": 32.892
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T12:00:00",
+          "actual": 7.372,
+          "predicted": 8.545,
+          "lower_ci": -15.736,
+          "upper_ci": 32.892
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T13:00:00",
+          "actual": 7.63,
+          "predicted": 8.63,
+          "lower_ci": -15.652,
+          "upper_ci": 32.976
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T14:00:00",
+          "actual": 7.692,
+          "predicted": 8.533,
+          "lower_ci": -15.748,
+          "upper_ci": 32.879
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T15:00:00",
+          "actual": 10.265,
+          "predicted": 8.516,
+          "lower_ci": -15.765,
+          "upper_ci": 32.862
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T16:00:00",
+          "actual": 14.518,
+          "predicted": 10.406,
+          "lower_ci": -13.875,
+          "upper_ci": 34.752
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T17:00:00",
+          "actual": 14.96,
+          "predicted": 13.944,
+          "lower_ci": -10.337,
+          "upper_ci": 38.29
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T18:00:00",
+          "actual": 15.33,
+          "predicted": 14.63,
+          "lower_ci": -9.652,
+          "upper_ci": 38.976
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T19:00:00",
+          "actual": 15.16,
+          "predicted": 14.909,
+          "lower_ci": -9.373,
+          "upper_ci": 39.255
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T20:00:00",
+          "actual": 14.875,
+          "predicted": 14.645,
+          "lower_ci": -9.637,
+          "upper_ci": 38.991
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T21:00:00",
+          "actual": 14.477,
+          "predicted": 14.431,
+          "lower_ci": -9.85,
+          "upper_ci": 38.777
+        },
+        {
+          "building_id": "Wolf_office_Joana",
+          "time": "2017-12-31T22:00:00",
+          "actual": 14.553,
+          "predicted": 13.962,
+          "lower_ci": -10.319,
+          "upper_ci": 38.308
+        }
+      ]
+    }
+  ],
+  "chart_metric": "empirical_coverage",
+  "x_key": "model",
+  "summary": "Validation-calibrated 95% intervals on 111,975 held-out BDG2 hours: best interval score 118.0026 for xgboost with empirical coverage 0.9516 (target 0.95).",
+  "artifact_path": "artifacts\\bdg2\\uncertainty_h1_a0.05_s42.json"
+}

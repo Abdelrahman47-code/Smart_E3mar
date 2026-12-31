@@ -1,0 +1,4 @@
+calibration_samples,dataset,empirical_coverage,horizon_hours,interval_score,mean_interval_width_kwh,model,residual_quantile_high,residual_quantile_low,target_coverage,test_samples
+111803,BDG2,0.9444,24,484.5121,169.5085,seasonal_naive,88.0161,-81.4923,0.95,111835
+111803,BDG2,0.9438,24,366.3587,142.5343,ridge,71.5162,-71.0181,0.95,111835
+111803,BDG2,0.9465,24,264.655,95.9235,xgboost,48.3119,-47.6116,0.95,111835

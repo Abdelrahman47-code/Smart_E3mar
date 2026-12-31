@@ -1,0 +1,344 @@
+{
+  "experiment_code": "EXP-14",
+  "name": "BDG2 SHAP Rank Stability (Seeds, Sites & Time)",
+  "dataset_source": "Building Data Genome Project 2 (BDG2). Zenodo 3887306. DOI: 10.5281/zenodo.3887306. License: CC BY 4.0.",
+  "doi": "10.5281/zenodo.3887306",
+  "horizon_hours": 1,
+  "seeds": [
+    41,
+    42
+  ],
+  "runs": [
+    {
+      "seed": 41,
+      "train_samples": 8000,
+      "eval_samples": 300,
+      "importance": {
+        "outdoor_temp_c": 0.49999,
+        "outdoor_dew_c": 0.405963,
+        "temp_dew_spread_c": 0.1321,
+        "relative_humidity_pct": 0.094138,
+        "wind_speed_mps": 0.112095,
+        "cloud_coverage_pct": 0.114109,
+        "sea_level_pressure_pa": 0.105663,
+        "precip_1h_mm": 0.041403,
+        "hour_sin": 5.419596,
+        "hour_cos": 1.084323,
+        "dow_sin": 0.541223,
+        "dow_cos": 0.132171,
+        "month_sin": 0.052297,
+        "month_cos": 0.090904,
+        "is_weekend": 0.062387,
+        "log_sqm": 0.271637,
+        "occupants": 0.005289,
+        "energy_kwh": 92.19117,
+        "energy_lag_1h": 23.213285,
+        "energy_lag_24h": 1.088202,
+        "energy_lag_168h": 3.071869,
+        "energy_roll_mean_24h": 2.30397,
+        "energy_roll_mean_168h": 1.149229,
+        "energy_roll_std_24h": 0.790235
+      },
+      "ranks": {
+        "outdoor_temp_c": 11,
+        "outdoor_dew_c": 12,
+        "temp_dew_spread_c": 15,
+        "relative_humidity_pct": 19,
+        "wind_speed_mps": 17,
+        "cloud_coverage_pct": 16,
+        "sea_level_pressure_pa": 18,
+        "precip_1h_mm": 23,
+        "hour_sin": 3,
+        "hour_cos": 8,
+        "dow_sin": 10,
+        "dow_cos": 14,
+        "month_sin": 22,
+        "month_cos": 20,
+        "is_weekend": 21,
+        "log_sqm": 13,
+        "occupants": 24,
+        "energy_kwh": 1,
+        "energy_lag_1h": 2,
+        "energy_lag_24h": 7,
+        "energy_lag_168h": 4,
+        "energy_roll_mean_24h": 5,
+        "energy_roll_mean_168h": 6,
+        "energy_roll_std_24h": 9
+      },
+      "top_features": [
+        "energy_kwh",
+        "energy_lag_1h",
+        "hour_sin"
+      ]
+    },
+    {
+      "seed": 42,
+      "train_samples": 8000,
+      "eval_samples": 300,
+      "importance": {
+        "outdoor_temp_c": 0.55289,
+        "outdoor_dew_c": 0.380142,
+        "temp_dew_spread_c": 0.158779,
+        "relative_humidity_pct": 0.149013,
+        "wind_speed_mps": 0.070767,
+        "cloud_coverage_pct": 0.082107,
+        "sea_level_pressure_pa": 0.137913,
+        "precip_1h_mm": 0.010817,
+        "hour_sin": 4.114076,
+        "hour_cos": 1.049527,
+        "dow_sin": 0.514762,
+        "dow_cos": 0.120273,
+        "month_sin": 0.078629,
+        "month_cos": 0.10579,
+        "is_weekend": 0.09266,
+        "log_sqm": 0.19331,
+        "occupants": 0.027996,
+        "energy_kwh": 106.395714,
+        "energy_lag_1h": 9.344747,
+        "energy_lag_24h": 1.843794,
+        "energy_lag_168h": 2.532336,
+        "energy_roll_mean_24h": 1.873301,
+        "energy_roll_mean_168h": 1.574656,
+        "energy_roll_std_24h": 0.754918
+      },
+      "ranks": {
+        "outdoor_temp_c": 10,
+        "outdoor_dew_c": 12,
+        "temp_dew_spread_c": 14,
+        "relative_humidity_pct": 15,
+        "wind_speed_mps": 22,
+        "cloud_coverage_pct": 20,
+        "sea_level_pressure_pa": 16,
+        "precip_1h_mm": 24,
+        "hour_sin": 3,
+        "hour_cos": 8,
+        "dow_sin": 11,
+        "dow_cos": 17,
+        "month_sin": 21,
+        "month_cos": 18,
+        "is_weekend": 19,
+        "log_sqm": 13,
+        "occupants": 23,
+        "energy_kwh": 1,
+        "energy_lag_1h": 2,
+        "energy_lag_24h": 6,
+        "energy_lag_168h": 4,
+        "energy_roll_mean_24h": 5,
+        "energy_roll_mean_168h": 7,
+        "energy_roll_std_24h": 9
+      },
+      "top_features": [
+        "energy_kwh",
+        "energy_lag_1h",
+        "hour_sin"
+      ]
+    }
+  ],
+  "pairwise": [
+    {
+      "dimension": "seed",
+      "comparison": "seed 41 vs 42",
+      "seed_pair": "41-42",
+      "seed_a": 41,
+      "seed_b": 42,
+      "spearman_rank_corr": 0.9626,
+      "kendall_tau": 0.8841,
+      "top_3_jaccard": 1.0
+    }
+  ],
+  "time_stability": [
+    {
+      "dimension": "time",
+      "comparison": "early_val vs late_val",
+      "seed_pair": "early-vs-late",
+      "spearman_rank_corr": 0.9748,
+      "kendall_tau": 0.913,
+      "top_3_jaccard": 1.0
+    }
+  ],
+  "site_stability": [
+    {
+      "dimension": "site",
+      "comparison": "Hog vs Panther",
+      "seed_pair": "Hog-Panther",
+      "spearman_rank_corr": 0.9287,
+      "kendall_tau": 0.8116,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Hog vs Fox",
+      "seed_pair": "Hog-Fox",
+      "spearman_rank_corr": 0.953,
+      "kendall_tau": 0.8333,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Hog vs Peacock",
+      "seed_pair": "Hog-Peacock",
+      "spearman_rank_corr": 0.9687,
+      "kendall_tau": 0.8696,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Hog vs Rat",
+      "seed_pair": "Hog-Rat",
+      "spearman_rank_corr": 0.9591,
+      "kendall_tau": 0.8623,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Panther vs Fox",
+      "seed_pair": "Panther-Fox",
+      "spearman_rank_corr": 0.9104,
+      "kendall_tau": 0.8043,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Panther vs Peacock",
+      "seed_pair": "Panther-Peacock",
+      "spearman_rank_corr": 0.9704,
+      "kendall_tau": 0.8986,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Panther vs Rat",
+      "seed_pair": "Panther-Rat",
+      "spearman_rank_corr": 0.9739,
+      "kendall_tau": 0.9058,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Fox vs Peacock",
+      "seed_pair": "Fox-Peacock",
+      "spearman_rank_corr": 0.947,
+      "kendall_tau": 0.8333,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Fox vs Rat",
+      "seed_pair": "Fox-Rat",
+      "spearman_rank_corr": 0.9348,
+      "kendall_tau": 0.8406,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Peacock vs Rat",
+      "seed_pair": "Peacock-Rat",
+      "spearman_rank_corr": 0.9678,
+      "kendall_tau": 0.8768,
+      "top_3_jaccard": 1.0
+    }
+  ],
+  "rows": [
+    {
+      "dimension": "seed",
+      "comparison": "seed 41 vs 42",
+      "seed_pair": "41-42",
+      "seed_a": 41,
+      "seed_b": 42,
+      "spearman_rank_corr": 0.9626,
+      "kendall_tau": 0.8841,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "time",
+      "comparison": "early_val vs late_val",
+      "seed_pair": "early-vs-late",
+      "spearman_rank_corr": 0.9748,
+      "kendall_tau": 0.913,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Hog vs Panther",
+      "seed_pair": "Hog-Panther",
+      "spearman_rank_corr": 0.9287,
+      "kendall_tau": 0.8116,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Hog vs Fox",
+      "seed_pair": "Hog-Fox",
+      "spearman_rank_corr": 0.953,
+      "kendall_tau": 0.8333,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Hog vs Peacock",
+      "seed_pair": "Hog-Peacock",
+      "spearman_rank_corr": 0.9687,
+      "kendall_tau": 0.8696,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Hog vs Rat",
+      "seed_pair": "Hog-Rat",
+      "spearman_rank_corr": 0.9591,
+      "kendall_tau": 0.8623,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Panther vs Fox",
+      "seed_pair": "Panther-Fox",
+      "spearman_rank_corr": 0.9104,
+      "kendall_tau": 0.8043,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Panther vs Peacock",
+      "seed_pair": "Panther-Peacock",
+      "spearman_rank_corr": 0.9704,
+      "kendall_tau": 0.8986,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Panther vs Rat",
+      "seed_pair": "Panther-Rat",
+      "spearman_rank_corr": 0.9739,
+      "kendall_tau": 0.9058,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Fox vs Peacock",
+      "seed_pair": "Fox-Peacock",
+      "spearman_rank_corr": 0.947,
+      "kendall_tau": 0.8333,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Fox vs Rat",
+      "seed_pair": "Fox-Rat",
+      "spearman_rank_corr": 0.9348,
+      "kendall_tau": 0.8406,
+      "top_3_jaccard": 1.0
+    },
+    {
+      "dimension": "site",
+      "comparison": "Peacock vs Rat",
+      "seed_pair": "Peacock-Rat",
+      "spearman_rank_corr": 0.9678,
+      "kendall_tau": 0.8768,
+      "top_3_jaccard": 1.0
+    }
+  ],
+  "chart_metric": "spearman_rank_corr",
+  "x_key": "comparison",
+  "summary": "Across 2 seeded XGBoost models on 300 BDG2 validation hours (h=1h): seed SHAP Spearman=0.9626, Kendall tau=0.8841, top-3 Jaccard=1.0000; across-time Spearman=0.9748, across-site mean Spearman=0.9514."
+}

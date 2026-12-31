@@ -1,0 +1,4 @@
+avg_decision_ms,comfort_violation_hours,controller,data_source_label,degree_hours_outside_band,electricity_cost_usd,energy_savings_pct,peak_demand_kw,setpoint_slew_std,steps,total_carbon_kg,total_energy_kwh
+0.466,7.25,rule_based,BOPTEST Physics Engine (External REST),17.553,1.646,0.0,2.384,0.5772,48,3.8417,9.147
+0.699,7.0,mpc,BOPTEST Physics Engine (External REST),7.015,1.803,-9.5,1.732,0.2392,48,4.2067,10.016
+1.588,0.25,rl_ppo,BOPTEST Physics Engine (External REST),0.085,3.214,-95.21,2.18,0.2629,48,7.4995,17.856

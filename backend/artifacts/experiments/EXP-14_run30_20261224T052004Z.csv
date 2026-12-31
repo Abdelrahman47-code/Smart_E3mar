@@ -1,0 +1,15 @@
+comparison,dimension,kendall_tau,seed_a,seed_b,seed_pair,spearman_rank_corr,top_5_jaccard
+seed 41 vs 42,seed,0.8188,41,42,41-42,0.9374,1.0
+seed 41 vs 43,seed,0.8188,41,43,41-43,0.9357,0.6667
+seed 42 vs 43,seed,0.8696,42,43,42-43,0.9574,0.6667
+early_val vs late_val,time,0.971,,,early-vs-late,0.9913,1.0
+Hog vs Panther,site,0.9058,,,Hog-Panther,0.9774,1.0
+Hog vs Fox,site,0.8986,,,Hog-Fox,0.9617,1.0
+Hog vs Peacock,site,0.8551,,,Hog-Peacock,0.953,0.6667
+Hog vs Rat,site,0.9275,,,Hog-Rat,0.9817,1.0
+Panther vs Fox,site,0.8333,,,Panther-Fox,0.9304,1.0
+Panther vs Peacock,site,0.9203,,,Panther-Peacock,0.9765,0.6667
+Panther vs Rat,site,0.9203,,,Panther-Rat,0.9774,1.0
+Fox vs Peacock,site,0.8406,,,Fox-Peacock,0.9365,0.6667
+Fox vs Rat,site,0.8551,,,Fox-Rat,0.94,1.0
+Peacock vs Rat,site,0.8406,,,Peacock-Rat,0.9461,0.6667

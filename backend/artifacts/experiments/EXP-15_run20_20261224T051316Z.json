@@ -1,0 +1,48 @@
+{
+  "id": 20,
+  "experiment_code": "EXP-15",
+  "name": "Confidence-Aware MPC Decision Gating",
+  "rows": [
+    {
+      "label": "MPC (no confidence gate)",
+      "controller": "mpc",
+      "scenario": "normal_weather",
+      "confidence_gate": false,
+      "building_code": "nexus_hq",
+      "steps": 96,
+      "total_energy_kwh": 852.52,
+      "electricity_cost_usd": 170.54,
+      "total_carbon_kg": 358.0601,
+      "carbon_factor_kg_per_kwh": 0.42,
+      "peak_demand_kw": 64.14,
+      "comfort_violation_hours": 51.0,
+      "degree_hours_outside_band": 23.19,
+      "comfort_violations_count": 204,
+      "avg_decision_ms": 45.452,
+      "setpoint_slew_std": 0.3359,
+      "unsafe_actions": 0
+    },
+    {
+      "label": "MPC (confidence gate)",
+      "controller": "mpc",
+      "scenario": "normal_weather",
+      "confidence_gate": true,
+      "building_code": "nexus_hq",
+      "steps": 96,
+      "total_energy_kwh": 848.35,
+      "electricity_cost_usd": 169.7,
+      "total_carbon_kg": 356.3087,
+      "carbon_factor_kg_per_kwh": 0.42,
+      "peak_demand_kw": 63.96,
+      "comfort_violation_hours": 55.0,
+      "degree_hours_outside_band": 22.45,
+      "comfort_violations_count": 220,
+      "avg_decision_ms": 30.11,
+      "setpoint_slew_std": 0.2113,
+      "unsafe_actions": 0
+    }
+  ],
+  "summary": "Under noisy/dropped sensor observations, confidence gating changed comfort violations from 51.0 to 55.0 h and energy from 852.52 to 848.35 kWh.",
+  "chart_metric": "comfort_violation_hours",
+  "x_key": "label"
+}

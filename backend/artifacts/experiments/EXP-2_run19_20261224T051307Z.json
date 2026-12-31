@@ -1,0 +1,388 @@
+{
+  "id": 19,
+  "experiment_code": "EXP-2",
+  "name": "Energy Consumption Reduction (RBC vs MPC vs RL)",
+  "rows": [
+    {
+      "controller": "rule_based",
+      "scenario": "normal_weather",
+      "confidence_gate": false,
+      "building_code": "nexus_hq",
+      "steps": 96,
+      "total_energy_kwh": 885.27,
+      "electricity_cost_usd": 177.81,
+      "total_carbon_kg": 371.8126,
+      "carbon_factor_kg_per_kwh": 0.42,
+      "peak_demand_kw": 64.18,
+      "comfort_violation_hours": 92.0,
+      "degree_hours_outside_band": 112.17,
+      "comfort_violations_count": 368,
+      "avg_decision_ms": 0.741,
+      "setpoint_slew_std": 0.8481,
+      "unsafe_actions": 0,
+      "energy_savings_pct": 0.0
+    },
+    {
+      "controller": "mpc",
+      "scenario": "normal_weather",
+      "confidence_gate": false,
+      "building_code": "nexus_hq",
+      "steps": 96,
+      "total_energy_kwh": 820.48,
+      "electricity_cost_usd": 165.42,
+      "total_carbon_kg": 344.6003,
+      "carbon_factor_kg_per_kwh": 0.42,
+      "peak_demand_kw": 64.03,
+      "comfort_violation_hours": 15.5,
+      "degree_hours_outside_band": 1.76,
+      "comfort_violations_count": 62,
+      "avg_decision_ms": 36.342,
+      "setpoint_slew_std": 0.1899,
+      "unsafe_actions": 0,
+      "energy_savings_pct": 7.32
+    },
+    {
+      "controller": "rl_ppo",
+      "scenario": "normal_weather",
+      "confidence_gate": false,
+      "building_code": "nexus_hq",
+      "steps": 96,
+      "total_energy_kwh": 1052.07,
+      "electricity_cost_usd": 201.39,
+      "total_carbon_kg": 441.8681,
+      "carbon_factor_kg_per_kwh": 0.42,
+      "peak_demand_kw": 68.0,
+      "comfort_violation_hours": 137.25,
+      "degree_hours_outside_band": 129.72,
+      "comfort_violations_count": 549,
+      "avg_decision_ms": 4.723,
+      "setpoint_slew_std": 0.1609,
+      "unsafe_actions": 0,
+      "energy_savings_pct": -18.84
+    }
+  ],
+  "summary": "Over 24.0h on nexus_hq: RBC=885.27 kWh, MPC=820.48 kWh (7.32% savings, 1.76 deg-h discomfort), RL PPO=1052.07 kWh (-18.84% savings).",
+  "chart_metric": "total_energy_kwh",
+  "x_key": "controller",
+  "aggregated": {
+    "aggregated_rows": [
+      {
+        "label": "rule_based",
+        "steps": {
+          "mean": 96.0,
+          "std": 0.0,
+          "ci95_low": 96.0,
+          "ci95_high": 96.0,
+          "n": 3
+        },
+        "total_energy_kwh": {
+          "mean": 890.426667,
+          "std": 4.532553,
+          "ci95_low": 879.166273,
+          "ci95_high": 901.68706,
+          "n": 3
+        },
+        "electricity_cost_usd": {
+          "mean": 178.406667,
+          "std": 0.517912,
+          "ci95_low": 177.119997,
+          "ci95_high": 179.693336,
+          "n": 3
+        },
+        "total_carbon_kg": {
+          "mean": 373.978767,
+          "std": 1.903806,
+          "ci95_low": 369.249069,
+          "ci95_high": 378.708464,
+          "n": 3
+        },
+        "carbon_factor_kg_per_kwh": {
+          "mean": 0.42,
+          "std": 0.0,
+          "ci95_low": 0.42,
+          "ci95_high": 0.42,
+          "n": 3
+        },
+        "peak_demand_kw": {
+          "mean": 63.79,
+          "std": 0.340735,
+          "ci95_low": 62.9435,
+          "ci95_high": 64.6365,
+          "n": 3
+        },
+        "comfort_violation_hours": {
+          "mean": 91.333333,
+          "std": 1.607275,
+          "ci95_low": 87.340318,
+          "ci95_high": 95.326348,
+          "n": 3
+        },
+        "degree_hours_outside_band": {
+          "mean": 114.15,
+          "std": 2.265105,
+          "ci95_low": 108.522713,
+          "ci95_high": 119.777287,
+          "n": 3
+        },
+        "comfort_violations_count": {
+          "mean": 365.333333,
+          "std": 6.429101,
+          "ci95_low": 349.361273,
+          "ci95_high": 381.305393,
+          "n": 3
+        },
+        "avg_decision_ms": {
+          "mean": 0.641667,
+          "std": 0.104882,
+          "ci95_low": 0.381103,
+          "ci95_high": 0.90223,
+          "n": 3
+        },
+        "setpoint_slew_std": {
+          "mean": 0.8481,
+          "std": 0.0,
+          "ci95_low": 0.8481,
+          "ci95_high": 0.8481,
+          "n": 3
+        },
+        "unsafe_actions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "n": 3
+        },
+        "energy_savings_pct": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "n": 3
+        }
+      },
+      {
+        "label": "mpc",
+        "steps": {
+          "mean": 96.0,
+          "std": 0.0,
+          "ci95_low": 96.0,
+          "ci95_high": 96.0,
+          "n": 3
+        },
+        "total_energy_kwh": {
+          "mean": 816.396667,
+          "std": 3.543421,
+          "ci95_low": 807.59361,
+          "ci95_high": 825.199723,
+          "n": 3
+        },
+        "electricity_cost_usd": {
+          "mean": 164.84,
+          "std": 0.503885,
+          "ci95_low": 163.588179,
+          "ci95_high": 166.091821,
+          "n": 3
+        },
+        "total_carbon_kg": {
+          "mean": 342.887433,
+          "std": 1.48638,
+          "ci95_low": 339.194762,
+          "ci95_high": 346.580105,
+          "n": 3
+        },
+        "carbon_factor_kg_per_kwh": {
+          "mean": 0.42,
+          "std": 0.0,
+          "ci95_low": 0.42,
+          "ci95_high": 0.42,
+          "n": 3
+        },
+        "peak_demand_kw": {
+          "mean": 62.226667,
+          "std": 1.747923,
+          "ci95_low": 57.884236,
+          "ci95_high": 66.569098,
+          "n": 3
+        },
+        "comfort_violation_hours": {
+          "mean": 14.666667,
+          "std": 1.443376,
+          "ci95_low": 11.080833,
+          "ci95_high": 18.2525,
+          "n": 3
+        },
+        "degree_hours_outside_band": {
+          "mean": 1.703333,
+          "std": 0.049329,
+          "ci95_low": 1.580784,
+          "ci95_high": 1.825883,
+          "n": 3
+        },
+        "comfort_violations_count": {
+          "mean": 58.666667,
+          "std": 5.773503,
+          "ci95_low": 44.323333,
+          "ci95_high": 73.01,
+          "n": 3
+        },
+        "avg_decision_ms": {
+          "mean": 41.110667,
+          "std": 13.60685,
+          "ci95_low": 7.30665,
+          "ci95_high": 74.914684,
+          "n": 3
+        },
+        "setpoint_slew_std": {
+          "mean": 0.188,
+          "std": 0.021413,
+          "ci95_low": 0.134802,
+          "ci95_high": 0.241198,
+          "n": 3
+        },
+        "unsafe_actions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "n": 3
+        },
+        "energy_savings_pct": {
+          "mean": 8.31,
+          "std": 0.863771,
+          "ci95_low": 6.164101,
+          "ci95_high": 10.455899,
+          "n": 3
+        }
+      },
+      {
+        "label": "rl_ppo",
+        "steps": {
+          "mean": 96.0,
+          "std": 0.0,
+          "ci95_low": 96.0,
+          "ci95_high": 96.0,
+          "n": 3
+        },
+        "total_energy_kwh": {
+          "mean": 1050.576667,
+          "std": 1.327604,
+          "ci95_low": 1047.278448,
+          "ci95_high": 1053.874885,
+          "n": 3
+        },
+        "electricity_cost_usd": {
+          "mean": 201.113333,
+          "std": 0.364737,
+          "ci95_low": 200.207202,
+          "ci95_high": 202.019464,
+          "n": 3
+        },
+        "total_carbon_kg": {
+          "mean": 441.241633,
+          "std": 0.556638,
+          "ci95_low": 439.858757,
+          "ci95_high": 442.62451,
+          "n": 3
+        },
+        "carbon_factor_kg_per_kwh": {
+          "mean": 0.42,
+          "std": 0.0,
+          "ci95_low": 0.42,
+          "ci95_high": 0.42,
+          "n": 3
+        },
+        "peak_demand_kw": {
+          "mean": 68.643333,
+          "std": 1.586075,
+          "ci95_low": 64.702987,
+          "ci95_high": 72.58368,
+          "n": 3
+        },
+        "comfort_violation_hours": {
+          "mean": 134.75,
+          "std": 2.5,
+          "ci95_low": 128.539154,
+          "ci95_high": 140.960846,
+          "n": 3
+        },
+        "degree_hours_outside_band": {
+          "mean": 123.646667,
+          "std": 5.261524,
+          "ci95_low": 110.575262,
+          "ci95_high": 136.718071,
+          "n": 3
+        },
+        "comfort_violations_count": {
+          "mean": 539.0,
+          "std": 10.0,
+          "ci95_low": 514.156618,
+          "ci95_high": 563.843382,
+          "n": 3
+        },
+        "avg_decision_ms": {
+          "mean": 4.269,
+          "std": 2.663183,
+          "ci95_low": -2.347247,
+          "ci95_high": 10.885247,
+          "n": 3
+        },
+        "setpoint_slew_std": {
+          "mean": 0.169567,
+          "std": 0.007911,
+          "ci95_low": 0.149913,
+          "ci95_high": 0.18922,
+          "n": 3
+        },
+        "unsafe_actions": {
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "n": 3
+        },
+        "energy_savings_pct": {
+          "mean": -17.986667,
+          "std": 0.742316,
+          "ci95_low": -19.830831,
+          "ci95_high": -16.142502,
+          "n": 3
+        }
+      }
+    ],
+    "seed_count": 3
+  },
+  "significance_tests": [
+    {
+      "metric": "total_energy_kwh",
+      "baseline": "rule_based",
+      "compare_to": "mpc",
+      "n": 3,
+      "baseline_mean": 890.426667,
+      "compare_mean": 816.396667,
+      "delta_mean": -74.03,
+      "paired_ttest_p": 0.003932,
+      "paired_ttest_stat": -15.900135,
+      "wilcoxon_p": 0.25,
+      "wilcoxon_stat": 0.0
+    },
+    {
+      "metric": "total_energy_kwh",
+      "baseline": "rule_based",
+      "compare_to": "rl_ppo",
+      "n": 3,
+      "baseline_mean": 890.426667,
+      "compare_mean": 1050.576667,
+      "delta_mean": 160.15,
+      "paired_ttest_p": 0.000434,
+      "paired_ttest_stat": 48.002417,
+      "wilcoxon_p": 0.25,
+      "wilcoxon_stat": 0.0
+    }
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "multi_seed": true
+}

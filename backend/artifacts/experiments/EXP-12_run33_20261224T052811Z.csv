@@ -1,0 +1,5 @@
+dataset,horizon_hours,mae,mape_ge_1kwh,mape_samples,model,patch_len_hours,protocol,r2,rmse,seq_len_hours,test_windows,train_windows
+BDG2,24,26.9369,23.13,433,seasonal_naive,24,sampled_hourly_windows,0.802,81.7466,96,500,2000
+BDG2,24,24.8082,35.65,433,ridge,24,sampled_hourly_windows,0.8589,68.9963,96,500,2000
+BDG2,24,13.8244,12.47,433,xgboost,24,sampled_hourly_windows,0.9157,53.3417,96,500,2000
+BDG2,24,19.6578,17.07,433,patchtst,24,sampled_hourly_windows,0.8967,59.0524,96,500,2000
