@@ -155,7 +155,7 @@ Data-driven Three.js building twin supporting **6 live visualization modes** (`N
 
 ---
 
-### 4. Predictive AI — Energy & Thermal Forecasting
+### 4. Predictive AI - Energy & Thermal Forecasting
 
 Train and evaluate candidate models (`Ridge`, `Random Forest` with 95% CI, `XGBoost`, `PyTorch LSTM`) across `15m`, `1h`, `6h`, and `24h` horizons, manage the **Model Registry** (Inspect / Promote / Rollback), and audit every causal input feature.
 
@@ -165,7 +165,7 @@ Train and evaluate candidate models (`Ridge`, `Random Forest` with 95% CI, `XGBo
 
 ---
 
-### 5. Prescriptive AI — HVAC Control Optimization
+### 5. Prescriptive AI - HVAC Control Optimization
 
 Compare `Rule-Based`, `MPC`, and `PPO` recommendations per zone, activate any controller in the live simulation loop, train a Stable-Baselines3 PPO agent, apply manual overrides, and verify savings live against a parallel RBC shadow run.
 
@@ -173,7 +173,7 @@ Compare `Rule-Based`, `MPC`, and `PPO` recommendations per zone, activate any co
 
 ---
 
-### 6. Building Monitoring — Live Zone Telemetry Matrix
+### 6. Building Monitoring - Live Zone Telemetry Matrix
 
 Inspect every zone's current and predicted temperature, humidity, occupancy, HVAC mode, setpoint, energy consumption, comfort band status, and waste/anomaly flags with floor and waste-only filters.
 
@@ -321,7 +321,7 @@ Open `http://localhost:5173`. Vite proxies `/api` and `/ws` directly to `http://
 powershell -File backend\scripts\start_boptest.ps1 -SkipExperiment
 ```
 - The 4 long-running containers (`web-1` on `5000:8000`, `worker-1`, `minio-1`, `redis-1`) stay green/running.
-- The 2 one-time init containers (`provision-1`, `mc-1`) naturally exit once setup completes — **this is normal**.
+- The 2 one-time init containers (`provision-1`, `mc-1`) naturally exit once setup completes - **this is normal**.
 - Switch from **Local RC Demo** to **BOPTEST Adapter** inside the **Settings** page.
 
 ### 4. Automated Tests
